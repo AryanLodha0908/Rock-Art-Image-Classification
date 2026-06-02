@@ -1,0 +1,31 @@
+# config.yaml
+project_name: "Image_Classification_Pipeline"
+
+data:
+  images_dir: "data/images_resized"
+  labels_file: "data/labels.csv"
+  train_split: 0.7
+  val_split: 0.15
+  test_split: 0.15
+
+model:
+  name: "resnet18"
+  num_classes: null 
+  pretrained: true
+
+training:
+  image_size: 128
+  batch_size: 32
+  epochs: 1
+  learning_rate: 0.001
+  optimizer: "adamw"
+  weight_decay: 1e-4
+  patience: 10
+  mixed_precision: true
+  num_workers: 0
+
+logging:
+  use_wandb: false
+  wandb_project: "Image_Classification"
+  tensorboard_dir: "reports/tensorboard"
+  checkpoint_dir: "models"

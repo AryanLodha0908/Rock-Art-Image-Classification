@@ -1,0 +1,16 @@
+torch
+torchvision
+pandas
+numpy
+scikit-learn
+opencv-python
+albumentations
+matplotlib
+seaborn
+plotly
+tensorboard
+wandb
+grad-cam
+pyyaml
+tqdm
+Pillow
